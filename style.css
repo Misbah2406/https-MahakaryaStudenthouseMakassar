@@ -1,0 +1,655 @@
+/* ==============================================
+   RESET GLOBAL
+   ============================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary-color: #006699;
+    --secondary-color: #f5a623;
+    --dark-color: #333333;
+    --light-color: #f8f9fa;
+    --gray-color: #e9ecef;
+    --white-color: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ==============================================
+   NAVBAR
+   ============================================== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 0;
+    background-color: slategray;
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: var(--white-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo h2 span {
+    color: var(--secondary-color);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--white-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+}
+
+.btn-daftar {
+    background-color: var(--secondary-color);
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    color: var(--white-color)!important;
+    transition: background-color 0.3s ease;
+}
+
+.btn-daftar:hover {
+    background-color: #e0951a!important;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--white-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Navbar Sticky */
+.navbar-sticky {
+    background-color: var(--white-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 0.8rem 0;
+}
+
+.navbar-sticky .logo h2 {
+    color: var(--primary-color);
+}
+
+.navbar-sticky .nav-links a {
+    color: var(--dark-color);
+}
+
+.navbar-sticky .btn-daftar {
+    background-color: var(--primary-color);
+}
+
+.navbar-sticky .btn-daftar:hover {
+    background-color: #005580!important;
+}
+
+.navbar-sticky .menu-toggle {
+    color: var(--primary-color);
+}
+
+
+/*video*/
+
+.video-container {
+width: 60%;
+max-width: 1000px;
+margin: 0 auto;
+overflow: hidden;
+position: relative;
+
+}
+
+video {
+width: 80%;
+height: auto;
+
+}
+.body {
+    background-color: gainsboro;
+
+
+}
+/* ==============================================
+   HERO SECTION
+   ============================================== */
+.hero {
+    width: 100vw;
+    height: 100vh;
+    background: url('img/imgv.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    color: var(--white-color);
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #005580;
+}
+
+/* ==============================================
+   SECTION UMUM
+   ============================================== */
+section {
+    padding: 6rem 0;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--dark-color);
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ==============================================
+   TENTANG KAMI
+   ============================================== */
+.tentang {
+    background-color: var(--light-color);
+}
+
+.tentang-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.tentang-text h2 {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.tentang-text p {
+    color: var(--dark-color);
+    line-height: 2rem;
+    margin-bottom: 1.5rem;
+   font-size: 1.5rem;
+}
+
+.tentang-text ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    font-size: 1.5rem;
+}
+
+.tentang-text li {
+    color: var(--dark-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.tentang-text i {
+    color: var(--secondary-color);
+}
+
+.tentang-img img {
+    width: 80%;
+    height: auto;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ==============================================
+   TIPE UNIT
+   ============================================== */
+.tipe-unit {
+    background-color: var(--white-color);
+}
+
+.unit-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.unit-card {
+    background-color: var(--light-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.unit-card:hover {
+    transform: translateY(-5px);
+}
+
+.unit-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.card-content p {
+    color: var(--dark-color);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.fasilitas-unit {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.fasilitas-unit span {
+    background-color: var(--gray-color);
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    padding: 0.6rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #e0951a;
+}
+
+/* ==============================================
+   LOKASI
+   ============================================== */
+.lokasi {
+    background-color: var(--light-color);
+}
+
+.lokasi-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.lokasi-map img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.lokasi-detail h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.lokasi-detail p {
+    color: var(--dark-color);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.lokasi-detail ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.lokasi-detail li {
+    color: var(--dark-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.lokasi-detail i {
+    color: var(--secondary-color);
+}
+
+/* ==============================================
+   HARGA & PROMO
+   ============================================== */
+.harga {
+    background-color: var(--white-color);
+}
+
+.harga-table {
+    overflow-x: auto;
+    margin-bottom: 3rem;
+}
+
+.harga-table table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.harga-table th,
+.harga-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--gray-color);
+}
+
+.harga-table thead {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.harga-table tbody tr:hover {
+    background-color: var(--light-color);
+}
+
+.promo-info {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.promo-info h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.promo-info p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+/* ==============================================
+   KONTAK & DAFTAR
+   ============================================== */
+.kontak {
+    background-color: var(--light-color);
+}
+
+.kontak-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.kontak-info h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+}
+
+.kontak-info p {
+    color: var(--dark-color);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.info-item {
+    display: list-item;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    background-color: rgb(227, 235, 235);
+    color: var(--dark-color);
+}
+
+.info-item i {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
+
+.form-daftar {
+    background-color: var(--white-color);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.form-daftar h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    color: var(--dark-color);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--gray-color);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* ==============================================
+   FOOTER
+   ============================================== */
+.footer {
+    background-color: var(--dark-color);
+    color: var(--white-color);
+    padding: 3rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-logo h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.footer-logo h2 span {
+    color: var(--secondary-color);
+}
+
+.footer-logo p {
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+.footer-links h4,
+.footer-hubungi h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1frem;
+    color: var(--secondary-color);
+}
+
+.footer-links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footer-links a {
+    color: var(--white-color);
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+}
+
+.footer-hubungi p {
+    line-height: 1.6;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+/* ==============================================
+   EFEK ANIMASI & RESPONSIF
+   ============================================== */
+/* Efek Scroll */
+.opacity-0 {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsif untuk Layar Kecil */
+@media (max-width: 992px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--white-color);
+        flex-direction: column;
+        padding: 1rem 0;
+        gap: 1rem;
+        height: 0;
+        overflow: hidden;
+        transition: height 0.3s ease;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-active {
+        height: auto;
+        padding: 1.5rem 0;
+    }
+
+    .nav-links a {
+        color: var(--dark-color);
+    }
+
+    .hero-content h1 {
